@@ -16,6 +16,8 @@ jobs:
   guncelle:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      TZ: Europe/Istanbul
     steps:
       - uses: actions/checkout@v4
 
