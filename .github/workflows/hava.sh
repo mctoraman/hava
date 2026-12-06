@@ -12,6 +12,7 @@ JQ='
 | {
   il: $il,
   guncelleme: (now|todate),
+  guncellemeTR: ((now + 10800) | floor | todate | sub("Z$"; "+03:00")),
   simdi: {
     sicaklik:   $o.current.temperature_2m,
     kod:        $o.current.weather_code,
