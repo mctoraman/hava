@@ -1,1 +1,35 @@
-{"name":"Hava durumu guncelle","on":{"schedule":[{"cron":"7,37 * * * *"}],"workflow_dispatch":{}},"permissions":{"contents":"write"},"concurrency":"hava","jobs":{"guncelle":{"runs-on":"ubuntu-latest","steps":[{"uses":"actions/checkout@v4"},{"name":"Veriyi al ve kaydet","run":"bash .github/workflows/hava.sh"}]}}}
+name: Hava durumu guncelle
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hava
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Veri taze mi?
+        id: taze
+        run: |
+          son=$(jq -r .guncelleme 01.json 2>/dev/null || echo 1970-01-01T00:00:00Z)
+          yas=$(( $(date +%s) - $(date -d "$son" +%s) ))
+          echo "Verinin yasi: ${yas} sn"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$yas" -lt 1200 ]; then
+            echo "Veri taze, atlaniyor"
+            echo "atla=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Veriyi al ve kaydet
+        if: steps.taze.outputs.atla != 'true'
+        run: bash .github/workflows/hava.sh
