@@ -78,4 +78,4 @@ cp 01.json hava.json      # eski adres bozulmasin
 git config user.name "hava-bot"
 git config user.email "hava-bot@users.noreply.github.com"
 git add [0-9][0-9].json hava.json
-git diff --cached --quiet || (git commit -m "hava guncelle" && git push)
+git diff --cached --quiet || (git commit -m "hava guncelle" && git pull --rebase -q && git push)
