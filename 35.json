@@ -1,31 +1,19 @@
 {
   "il": "35",
-  "guncelleme": "2026-12-08T20:30:46Z",
-  "guncellemeTR": "2026-12-08T23:30:46+03:00",
+  "guncelleme": "2026-12-08T21:01:01Z",
+  "guncellemeTR": "2026-12-09T00:01:01+03:00",
   "simdi": {
-    "sicaklik": -0.4,
+    "sicaklik": -0.5,
     "kod": 0,
-    "hissedilen": -3.9,
+    "hissedilen": -4.0,
     "nem": 70,
     "ruzgar": 4.7,
     "ruzgarHamle": 8.3,
-    "ruzgarYonu": 94,
-    "basinc": 1023.4,
+    "ruzgarYonu": 90,
+    "basinc": 1023.2,
     "yagis": 0.00
   },
   "gunler": [
-    {
-      "tarih": "2026-12-08",
-      "kod": 0,
-      "max": 8.7,
-      "min": -0.5,
-      "yagis": 0.00,
-      "yagisOlasilik": 0,
-      "ruzgarMax": 8.2,
-      "uv": 2.75,
-      "gunDogumu": "2026-12-08T08:15",
-      "gunBatimi": "2026-12-08T17:50"
-    },
     {
       "tarih": "2026-12-09",
       "kod": 3,
@@ -78,10 +66,10 @@
       "tarih": "2026-12-13",
       "kod": 80,
       "max": 13.6,
-      "min": 5.3,
+      "min": 6.5,
       "yagis": 22.00,
       "yagisOlasilik": 79,
-      "ruzgarMax": 17.8,
+      "ruzgarMax": 16.3,
       "uv": 2.45,
       "gunDogumu": "2026-12-13T08:19",
       "gunBatimi": "2026-12-13T17:50"
@@ -89,23 +77,29 @@
     {
       "tarih": "2026-12-14",
       "kod": 3,
-      "max": 8.7,
-      "min": 3.3,
+      "max": 10.1,
+      "min": 4.6,
       "yagis": 0.00,
       "yagisOlasilik": 11,
-      "ruzgarMax": 8.1,
+      "ruzgarMax": 9.3,
       "uv": 2.40,
       "gunDogumu": "2026-12-14T08:20",
       "gunBatimi": "2026-12-14T17:51"
+    },
+    {
+      "tarih": "2026-12-15",
+      "kod": 3,
+      "max": 11.3,
+      "min": 5.3,
+      "yagis": 0.00,
+      "yagisOlasilik": 30,
+      "ruzgarMax": 7.9,
+      "uv": 2.15,
+      "gunDogumu": "2026-12-15T08:20",
+      "gunBatimi": "2026-12-15T17:51"
     }
   ],
   "saatlik": [
-    {
-      "saat": "2026-12-08T23:00",
-      "sicaklik": -0.2,
-      "kod": 0,
-      "yagisOlasilik": 0
-    },
     {
       "saat": "2026-12-09T00:00",
       "sicaklik": -0.5,
@@ -241,6 +235,12 @@
     {
       "saat": "2026-12-09T22:00",
       "sicaklik": 5.3,
+      "kod": 2,
+      "yagisOlasilik": 0
+    },
+    {
+      "saat": "2026-12-09T23:00",
+      "sicaklik": 4.6,
       "kod": 2,
       "yagisOlasilik": 0
     }

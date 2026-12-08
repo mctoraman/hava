@@ -1,7 +1,7 @@
 {
   "il": "05",
-  "guncelleme": "2026-12-08T20:30:46Z",
-  "guncellemeTR": "2026-12-08T23:30:46+03:00",
+  "guncelleme": "2026-12-08T21:01:00Z",
+  "guncellemeTR": "2026-12-09T00:01:00+03:00",
   "simdi": {
     "sicaklik": 0.7,
     "kod": 2,
@@ -10,22 +10,10 @@
     "ruzgar": 6.4,
     "ruzgarHamle": 14.0,
     "ruzgarYonu": 137,
-    "basinc": 972.8,
+    "basinc": 972.6,
     "yagis": 0.00
   },
   "gunler": [
-    {
-      "tarih": "2026-12-08",
-      "kod": 3,
-      "max": 0.9,
-      "min": -3.2,
-      "yagis": 0.00,
-      "yagisOlasilik": 0,
-      "ruzgarMax": 8.2,
-      "uv": 1.90,
-      "gunDogumu": "2026-12-08T07:47",
-      "gunBatimi": "2026-12-08T17:09"
-    },
     {
       "tarih": "2026-12-09",
       "kod": 85,
@@ -76,10 +64,10 @@
     },
     {
       "tarih": "2026-12-13",
-      "kod": 61,
+      "kod": 63,
       "max": 11.9,
-      "min": 3.5,
-      "yagis": 9.90,
+      "min": 3.8,
+      "yagis": 10.90,
       "yagisOlasilik": 87,
       "ruzgarMax": 12.4,
       "uv": 1.25,
@@ -88,24 +76,30 @@
     },
     {
       "tarih": "2026-12-14",
-      "kod": 61,
-      "max": 5.9,
-      "min": 0.7,
-      "yagis": 1.20,
+      "kod": 63,
+      "max": 6.2,
+      "min": 0.1,
+      "yagis": 4.10,
       "yagisOlasilik": 95,
-      "ruzgarMax": 7.4,
+      "ruzgarMax": 14.8,
       "uv": 2.70,
       "gunDogumu": "2026-12-14T07:52",
       "gunBatimi": "2026-12-14T17:09"
+    },
+    {
+      "tarih": "2026-12-15",
+      "kod": 45,
+      "max": 4.2,
+      "min": -0.5,
+      "yagis": 0.00,
+      "yagisOlasilik": 17,
+      "ruzgarMax": 2.3,
+      "uv": 2.20,
+      "gunDogumu": "2026-12-15T07:53",
+      "gunBatimi": "2026-12-15T17:10"
     }
   ],
   "saatlik": [
-    {
-      "saat": "2026-12-08T23:00",
-      "sicaklik": 0.7,
-      "kod": 2,
-      "yagisOlasilik": 0
-    },
     {
       "saat": "2026-12-09T00:00",
       "sicaklik": 0.7,
@@ -243,6 +237,12 @@
       "sicaklik": 0.8,
       "kod": 1,
       "yagisOlasilik": 33
+    },
+    {
+      "saat": "2026-12-09T23:00",
+      "sicaklik": 1.0,
+      "kod": 1,
+      "yagisOlasilik": 15
     }
   ]
 }
