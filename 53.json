@@ -1,27 +1,27 @@
 {
   "il": "53",
-  "guncelleme": "2026-12-09T12:30:50Z",
-  "guncellemeTR": "2026-12-09T15:30:50+03:00",
+  "guncelleme": "2026-12-09T13:00:55Z",
+  "guncellemeTR": "2026-12-09T16:00:55+03:00",
   "simdi": {
-    "sicaklik": 7.9,
+    "sicaklik": 8.1,
     "kod": 3,
-    "hissedilen": 4.8,
-    "nem": 47,
-    "ruzgar": 4.2,
-    "ruzgarHamle": 11.2,
-    "ruzgarYonu": 110,
-    "basinc": 1005.1,
+    "hissedilen": 5.1,
+    "nem": 46,
+    "ruzgar": 2.9,
+    "ruzgarHamle": 10.4,
+    "ruzgarYonu": 97,
+    "basinc": 1005.0,
     "yagis": 0.00
   },
   "gunler": [
     {
       "tarih": "2026-12-09",
       "kod": 80,
-      "max": 8.1,
+      "max": 8.2,
       "min": 1.7,
-      "yagis": 0.70,
+      "yagis": 1.10,
       "yagisOlasilik": 58,
-      "ruzgarMax": 21.0,
+      "ruzgarMax": 22.8,
       "uv": 2.45,
       "gunDogumu": "2026-12-09T07:31",
       "gunBatimi": "2026-12-09T16:49"
@@ -33,7 +33,7 @@
       "min": 3.4,
       "yagis": 0.00,
       "yagisOlasilik": 30,
-      "ruzgarMax": 14.6,
+      "ruzgarMax": 13.6,
       "uv": 2.50,
       "gunDogumu": "2026-12-10T07:31",
       "gunBatimi": "2026-12-10T16:49"
@@ -41,11 +41,11 @@
     {
       "tarih": "2026-12-11",
       "kod": 61,
-      "max": 13.6,
-      "min": 5.9,
-      "yagis": 1.50,
+      "max": 14.2,
+      "min": 6.0,
+      "yagis": 0.30,
       "yagisOlasilik": 35,
-      "ruzgarMax": 10.0,
+      "ruzgarMax": 10.6,
       "uv": 2.30,
       "gunDogumu": "2026-12-11T07:32",
       "gunBatimi": "2026-12-11T16:49"
@@ -53,23 +53,23 @@
     {
       "tarih": "2026-12-12",
       "kod": 3,
-      "max": 15.0,
-      "min": 5.6,
+      "max": 14.5,
+      "min": 6.1,
       "yagis": 0.00,
       "yagisOlasilik": 13,
-      "ruzgarMax": 11.7,
+      "ruzgarMax": 12.1,
       "uv": 2.45,
       "gunDogumu": "2026-12-12T07:33",
       "gunBatimi": "2026-12-12T16:49"
     },
     {
       "tarih": "2026-12-13",
-      "kod": 3,
-      "max": 16.0,
-      "min": 10.1,
-      "yagis": 0.30,
+      "kod": 80,
+      "max": 17.3,
+      "min": 10.9,
+      "yagis": 0.20,
       "yagisOlasilik": 34,
-      "ruzgarMax": 12.4,
+      "ruzgarMax": 14.2,
       "uv": 2.45,
       "gunDogumu": "2026-12-13T07:34",
       "gunBatimi": "2026-12-13T16:50"
@@ -77,11 +77,11 @@
     {
       "tarih": "2026-12-14",
       "kod": 80,
-      "max": 10.6,
+      "max": 11.2,
       "min": 6.6,
-      "yagis": 23.70,
+      "yagis": 25.60,
       "yagisOlasilik": 85,
-      "ruzgarMax": 17.7,
+      "ruzgarMax": 23.1,
       "uv": 2.00,
       "gunDogumu": "2026-12-14T07:34",
       "gunBatimi": "2026-12-14T16:50"
@@ -101,86 +101,80 @@
   ],
   "saatlik": [
     {
-      "saat": "2026-12-09T15:00",
-      "sicaklik": 7.9,
-      "kod": 3,
-      "yagisOlasilik": 0
-    },
-    {
       "saat": "2026-12-09T16:00",
-      "sicaklik": 7.8,
+      "sicaklik": 8.1,
       "kod": 3,
       "yagisOlasilik": 0
     },
     {
       "saat": "2026-12-09T17:00",
-      "sicaklik": 6.6,
+      "sicaklik": 6.9,
       "kod": 3,
       "yagisOlasilik": 0
     },
     {
       "saat": "2026-12-09T18:00",
-      "sicaklik": 5.3,
-      "kod": 3,
-      "yagisOlasilik": 0
-    },
-    {
-      "saat": "2026-12-09T19:00",
       "sicaklik": 5.5,
       "kod": 3,
       "yagisOlasilik": 0
     },
     {
+      "saat": "2026-12-09T19:00",
+      "sicaklik": 5.3,
+      "kod": 3,
+      "yagisOlasilik": 0
+    },
+    {
       "saat": "2026-12-09T20:00",
-      "sicaklik": 7.1,
+      "sicaklik": 7.2,
       "kod": 3,
       "yagisOlasilik": 3
     },
     {
       "saat": "2026-12-09T21:00",
-      "sicaklik": 6.8,
+      "sicaklik": 6.6,
       "kod": 3,
       "yagisOlasilik": 23
     },
     {
       "saat": "2026-12-09T22:00",
-      "sicaklik": 6.4,
+      "sicaklik": 6.5,
       "kod": 80,
       "yagisOlasilik": 58
     },
     {
       "saat": "2026-12-09T23:00",
-      "sicaklik": 5.7,
-      "kod": 3,
+      "sicaklik": 5.8,
+      "kod": 80,
       "yagisOlasilik": 53
     },
     {
       "saat": "2026-12-10T00:00",
-      "sicaklik": 5.3,
+      "sicaklik": 5.6,
       "kod": 3,
       "yagisOlasilik": 30
     },
     {
       "saat": "2026-12-10T01:00",
-      "sicaklik": 4.7,
+      "sicaklik": 5.0,
       "kod": 3,
       "yagisOlasilik": 8
     },
     {
       "saat": "2026-12-10T02:00",
-      "sicaklik": 4.3,
-      "kod": 2,
+      "sicaklik": 4.0,
+      "kod": 3,
       "yagisOlasilik": 0
     },
     {
       "saat": "2026-12-10T03:00",
-      "sicaklik": 3.8,
+      "sicaklik": 4.1,
       "kod": 2,
       "yagisOlasilik": 0
     },
     {
       "saat": "2026-12-10T04:00",
-      "sicaklik": 3.6,
+      "sicaklik": 3.8,
       "kod": 0,
       "yagisOlasilik": 0
     },
@@ -192,7 +186,7 @@
     },
     {
       "saat": "2026-12-10T06:00",
-      "sicaklik": 3.5,
+      "sicaklik": 3.6,
       "kod": 0,
       "yagisOlasilik": 0
     },
@@ -204,44 +198,50 @@
     },
     {
       "saat": "2026-12-10T08:00",
-      "sicaklik": 3.5,
+      "sicaklik": 3.6,
       "kod": 0,
       "yagisOlasilik": 0
     },
     {
       "saat": "2026-12-10T09:00",
-      "sicaklik": 4.9,
+      "sicaklik": 5.2,
       "kod": 0,
       "yagisOlasilik": 0
     },
     {
       "saat": "2026-12-10T10:00",
-      "sicaklik": 7.6,
+      "sicaklik": 7.7,
       "kod": 0,
       "yagisOlasilik": 0
     },
     {
       "saat": "2026-12-10T11:00",
-      "sicaklik": 8.9,
+      "sicaklik": 9.0,
       "kod": 0,
       "yagisOlasilik": 0
     },
     {
       "saat": "2026-12-10T12:00",
-      "sicaklik": 9.6,
+      "sicaklik": 9.7,
       "kod": 0,
       "yagisOlasilik": 0
     },
     {
       "saat": "2026-12-10T13:00",
-      "sicaklik": 10.4,
+      "sicaklik": 10.3,
       "kod": 0,
       "yagisOlasilik": 0
     },
     {
       "saat": "2026-12-10T14:00",
       "sicaklik": 10.7,
-      "kod": 0,
+      "kod": 2,
+      "yagisOlasilik": 0
+    },
+    {
+      "saat": "2026-12-10T15:00",
+      "sicaklik": 10.4,
+      "kod": 3,
       "yagisOlasilik": 0
     }
   ]
