@@ -1,16 +1,16 @@
 {
   "il": "76",
-  "guncelleme": "2026-12-10T09:30:50Z",
-  "guncellemeTR": "2026-12-10T12:30:50+03:00",
+  "guncelleme": "2026-12-10T10:00:59Z",
+  "guncellemeTR": "2026-12-10T13:00:59+03:00",
   "simdi": {
-    "sicaklik": 1.5,
+    "sicaklik": 1.9,
     "kod": 0,
-    "hissedilen": -2.1,
-    "nem": 51,
-    "ruzgar": 3.7,
+    "hissedilen": -1.6,
+    "nem": 50,
+    "ruzgar": 2.6,
     "ruzgarHamle": 9.4,
-    "ruzgarYonu": 11,
-    "basinc": 918.9,
+    "ruzgarYonu": 16,
+    "basinc": 918.7,
     "yagis": 0.00
   },
   "gunler": [
@@ -100,12 +100,6 @@
     }
   ],
   "saatlik": [
-    {
-      "saat": "2026-12-10T12:00",
-      "sicaklik": 1.0,
-      "kod": 0,
-      "yagisOlasilik": 0
-    },
     {
       "saat": "2026-12-10T13:00",
       "sicaklik": 1.9,
@@ -241,6 +235,12 @@
     {
       "saat": "2026-12-11T11:00",
       "sicaklik": -1.4,
+      "kod": 2,
+      "yagisOlasilik": 0
+    },
+    {
+      "saat": "2026-12-11T12:00",
+      "sicaklik": -0.1,
       "kod": 2,
       "yagisOlasilik": 0
     }
