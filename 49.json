@@ -1,16 +1,16 @@
 {
   "il": "49",
-  "guncelleme": "2026-12-11T05:30:46Z",
-  "guncellemeTR": "2026-12-11T08:30:46+03:00",
+  "guncelleme": "2026-12-11T06:00:58Z",
+  "guncellemeTR": "2026-12-11T09:00:58+03:00",
   "simdi": {
-    "sicaklik": -8.0,
+    "sicaklik": -7.4,
     "kod": 2,
-    "hissedilen": -11.6,
+    "hissedilen": -11.0,
     "nem": 76,
     "ruzgar": 1.8,
     "ruzgarHamle": 6.1,
-    "ruzgarYonu": 143,
-    "basinc": 867.4,
+    "ruzgarYonu": 79,
+    "basinc": 867.6,
     "yagis": 0.00
   },
   "gunler": [
@@ -22,7 +22,7 @@
       "yagis": 7.70,
       "yagisOlasilik": 100,
       "ruzgarMax": 8.0,
-      "uv": 2.80,
+      "uv": 2.85,
       "gunDogumu": "2026-12-11T07:21",
       "gunBatimi": "2026-12-11T16:52"
     },
@@ -58,7 +58,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 8,
       "ruzgarMax": 3.6,
-      "uv": 3.00,
+      "uv": 3.40,
       "gunDogumu": "2026-12-14T07:23",
       "gunBatimi": "2026-12-14T16:52"
     },
@@ -70,7 +70,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 6,
       "ruzgarMax": 5.0,
-      "uv": 2.70,
+      "uv": 2.80,
       "gunDogumu": "2026-12-15T07:24",
       "gunBatimi": "2026-12-15T16:53"
     },
@@ -82,7 +82,7 @@
       "yagis": 0.20,
       "yagisOlasilik": 19,
       "ruzgarMax": 5.7,
-      "uv": 2.45,
+      "uv": 2.80,
       "gunDogumu": "2026-12-16T07:25",
       "gunBatimi": "2026-12-16T16:53"
     },
@@ -94,18 +94,12 @@
       "yagis": 1.00,
       "yagisOlasilik": 29,
       "ruzgarMax": 5.2,
-      "uv": 1.45,
+      "uv": 1.90,
       "gunDogumu": "2026-12-17T07:25",
       "gunBatimi": "2026-12-17T16:53"
     }
   ],
   "saatlik": [
-    {
-      "saat": "2026-12-11T08:00",
-      "sicaklik": -8.7,
-      "kod": 2,
-      "yagisOlasilik": 0
-    },
     {
       "saat": "2026-12-11T09:00",
       "sicaklik": -7.4,
@@ -243,6 +237,12 @@
       "sicaklik": -3.6,
       "kod": 77,
       "yagisOlasilik": 5
+    },
+    {
+      "saat": "2026-12-12T08:00",
+      "sicaklik": -2.8,
+      "kod": 3,
+      "yagisOlasilik": 8
     }
   ]
 }
