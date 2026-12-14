@@ -1,16 +1,16 @@
 {
   "il": "04",
-  "guncelleme": "2026-12-14T11:30:42Z",
-  "guncellemeTR": "2026-12-14T14:30:42+03:00",
+  "guncelleme": "2026-12-14T12:01:04Z",
+  "guncellemeTR": "2026-12-14T15:01:04+03:00",
   "simdi": {
     "sicaklik": 1.1,
     "kod": 3,
-    "hissedilen": -1.4,
+    "hissedilen": -1.5,
     "nem": 85,
-    "ruzgar": 1.5,
+    "ruzgar": 2.2,
     "ruzgarHamle": 3.6,
-    "ruzgarYonu": 76,
-    "basinc": 836.1,
+    "ruzgarYonu": 90,
+    "basinc": 836.2,
     "yagis": 0.00
   },
   "gunler": [
@@ -22,7 +22,7 @@
       "yagis": 0.20,
       "yagisOlasilik": 18,
       "ruzgarMax": 3.4,
-      "uv": 2.85,
+      "uv": 2.90,
       "gunDogumu": "2026-12-14T07:20",
       "gunBatimi": "2026-12-14T16:43"
     },
@@ -46,7 +46,7 @@
       "yagis": 0.20,
       "yagisOlasilik": 35,
       "ruzgarMax": 2.4,
-      "uv": 2.85,
+      "uv": 2.90,
       "gunDogumu": "2026-12-16T07:22",
       "gunBatimi": "2026-12-16T16:44"
     },
@@ -58,7 +58,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 35,
       "ruzgarMax": 11.4,
-      "uv": 3.10,
+      "uv": 2.90,
       "gunDogumu": "2026-12-17T07:22",
       "gunBatimi": "2026-12-17T16:44"
     },
@@ -70,7 +70,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 5,
       "ruzgarMax": 7.1,
-      "uv": 2.60,
+      "uv": 2.80,
       "gunDogumu": "2026-12-18T07:23",
       "gunBatimi": "2026-12-18T16:45"
     },
@@ -82,7 +82,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 2,
       "ruzgarMax": 4.7,
-      "uv": 3.00,
+      "uv": 3.05,
       "gunDogumu": "2026-12-19T07:24",
       "gunBatimi": "2026-12-19T16:45"
     },
@@ -100,12 +100,6 @@
     }
   ],
   "saatlik": [
-    {
-      "saat": "2026-12-14T14:00",
-      "sicaklik": 1.0,
-      "kod": 3,
-      "yagisOlasilik": 0
-    },
     {
       "saat": "2026-12-14T15:00",
       "sicaklik": 1.1,
@@ -241,6 +235,12 @@
     {
       "saat": "2026-12-15T13:00",
       "sicaklik": -0.5,
+      "kod": 2,
+      "yagisOlasilik": 0
+    },
+    {
+      "saat": "2026-12-15T14:00",
+      "sicaklik": -0.2,
       "kod": 2,
       "yagisOlasilik": 0
     }
