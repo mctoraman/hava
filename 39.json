@@ -1,16 +1,16 @@
 {
   "il": "39",
-  "guncelleme": "2026-12-14T05:30:48Z",
-  "guncellemeTR": "2026-12-14T08:30:48+03:00",
+  "guncelleme": "2026-12-14T06:00:55Z",
+  "guncellemeTR": "2026-12-14T09:00:55+03:00",
   "simdi": {
-    "sicaklik": -2.0,
+    "sicaklik": -1.9,
     "kod": 2,
-    "hissedilen": -5.5,
+    "hissedilen": -5.3,
     "nem": 85,
-    "ruzgar": 5.7,
+    "ruzgar": 5.5,
     "ruzgarHamle": 10.1,
-    "ruzgarYonu": 55,
-    "basinc": 993.6,
+    "ruzgarYonu": 58,
+    "basinc": 993.5,
     "yagis": 0.00
   },
   "gunler": [
@@ -22,7 +22,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 0,
       "ruzgarMax": 6.0,
-      "uv": 1.90,
+      "uv": 1.95,
       "gunDogumu": "2026-12-14T08:30",
       "gunBatimi": "2026-12-14T17:41"
     },
@@ -34,7 +34,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 5,
       "ruzgarMax": 19.1,
-      "uv": 1.85,
+      "uv": 1.80,
       "gunDogumu": "2026-12-15T08:31",
       "gunBatimi": "2026-12-15T17:41"
     },
@@ -70,7 +70,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 0,
       "ruzgarMax": 7.1,
-      "uv": 2.20,
+      "uv": 2.25,
       "gunDogumu": "2026-12-18T08:33",
       "gunBatimi": "2026-12-18T17:42"
     },
@@ -82,7 +82,7 @@
       "yagis": 0.90,
       "yagisOlasilik": 5,
       "ruzgarMax": 15.8,
-      "uv": 1.75,
+      "uv": 1.95,
       "gunDogumu": "2026-12-19T08:33",
       "gunBatimi": "2026-12-19T17:42"
     },
@@ -94,18 +94,12 @@
       "yagis": 2.00,
       "yagisOlasilik": 23,
       "ruzgarMax": 23.3,
-      "uv": 1.55,
+      "uv": 1.70,
       "gunDogumu": "2026-12-20T08:34",
       "gunBatimi": "2026-12-20T17:43"
     }
   ],
   "saatlik": [
-    {
-      "saat": "2026-12-14T08:00",
-      "sicaklik": -1.9,
-      "kod": 2,
-      "yagisOlasilik": 0
-    },
     {
       "saat": "2026-12-14T09:00",
       "sicaklik": -1.9,
@@ -243,6 +237,12 @@
       "sicaklik": 0.6,
       "kod": 3,
       "yagisOlasilik": 5
+    },
+    {
+      "saat": "2026-12-15T08:00",
+      "sicaklik": 0.8,
+      "kod": 3,
+      "yagisOlasilik": 0
     }
   ]
 }
