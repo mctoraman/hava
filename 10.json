@@ -1,16 +1,16 @@
 {
   "il": "10",
-  "guncelleme": "2026-12-24T17:30:57Z",
-  "guncellemeTR": "2026-12-24T20:30:57+03:00",
+  "guncelleme": "2026-12-24T18:01:16Z",
+  "guncellemeTR": "2026-12-24T21:01:16+03:00",
   "simdi": {
-    "sicaklik": 9.5,
+    "sicaklik": 9.1,
     "kod": 3,
-    "hissedilen": 7.8,
-    "nem": 77,
-    "ruzgar": 4.6,
+    "hissedilen": 7.3,
+    "nem": 79,
+    "ruzgar": 5.0,
     "ruzgarHamle": 7.9,
-    "ruzgarYonu": 321,
-    "basinc": 996.0,
+    "ruzgarYonu": 330,
+    "basinc": 995.5,
     "yagis": 0.00
   },
   "gunler": [
@@ -34,7 +34,7 @@
       "yagis": 6.60,
       "yagisOlasilik": 88,
       "ruzgarMax": 17.0,
-      "uv": 2.35,
+      "uv": 2.45,
       "gunDogumu": "2026-12-25T08:27",
       "gunBatimi": "2026-12-25T17:49"
     },
@@ -46,7 +46,7 @@
       "yagis": 9.80,
       "yagisOlasilik": 70,
       "ruzgarMax": 26.7,
-      "uv": 0.35,
+      "uv": 0.25,
       "gunDogumu": "2026-12-26T08:27",
       "gunBatimi": "2026-12-26T17:50"
     },
@@ -58,7 +58,7 @@
       "yagis": 11.90,
       "yagisOlasilik": 89,
       "ruzgarMax": 29.2,
-      "uv": 0.60,
+      "uv": 0.65,
       "gunDogumu": "2026-12-27T08:28",
       "gunBatimi": "2026-12-27T17:50"
     },
@@ -70,7 +70,7 @@
       "yagis": 2.10,
       "yagisOlasilik": 86,
       "ruzgarMax": 20.2,
-      "uv": 0.25,
+      "uv": 0.20,
       "gunDogumu": "2026-12-28T08:28",
       "gunBatimi": "2026-12-28T17:51"
     },
@@ -82,7 +82,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 3,
       "ruzgarMax": 5.3,
-      "uv": 2.15,
+      "uv": 2.40,
       "gunDogumu": "2026-12-29T08:28",
       "gunBatimi": "2026-12-29T17:52"
     },
@@ -100,12 +100,6 @@
     }
   ],
   "saatlik": [
-    {
-      "saat": "2026-12-24T20:00",
-      "sicaklik": 10.1,
-      "kod": 3,
-      "yagisOlasilik": 0
-    },
     {
       "saat": "2026-12-24T21:00",
       "sicaklik": 9.1,
@@ -243,6 +237,12 @@
       "sicaklik": 10.2,
       "kod": 3,
       "yagisOlasilik": 35
+    },
+    {
+      "saat": "2026-12-25T20:00",
+      "sicaklik": 9.9,
+      "kod": 3,
+      "yagisOlasilik": 28
     }
   ]
 }

@@ -1,16 +1,16 @@
 {
   "il": "41",
-  "guncelleme": "2026-12-24T17:30:58Z",
-  "guncellemeTR": "2026-12-24T20:30:58+03:00",
+  "guncelleme": "2026-12-24T18:01:16Z",
+  "guncellemeTR": "2026-12-24T21:01:16+03:00",
   "simdi": {
-    "sicaklik": 10.1,
+    "sicaklik": 9.8,
     "kod": 3,
-    "hissedilen": 7.9,
-    "nem": 72,
-    "ruzgar": 7.0,
+    "hissedilen": 7.5,
+    "nem": 73,
+    "ruzgar": 7.3,
     "ruzgarHamle": 18.0,
-    "ruzgarYonu": 12,
-    "basinc": 996.4,
+    "ruzgarYonu": 11,
+    "basinc": 995.9,
     "yagis": 0.00
   },
   "gunler": [
@@ -46,7 +46,7 @@
       "yagis": 5.10,
       "yagisOlasilik": 58,
       "ruzgarMax": 8.6,
-      "uv": 0.20,
+      "uv": 0.70,
       "gunDogumu": "2026-12-26T08:23",
       "gunBatimi": "2026-12-26T17:38"
     },
@@ -58,7 +58,7 @@
       "yagis": 10.40,
       "yagisOlasilik": 80,
       "ruzgarMax": 17.4,
-      "uv": 0.40,
+      "uv": 0.20,
       "gunDogumu": "2026-12-27T08:23",
       "gunBatimi": "2026-12-27T17:39"
     },
@@ -70,7 +70,7 @@
       "yagis": 14.60,
       "yagisOlasilik": 86,
       "ruzgarMax": 11.5,
-      "uv": 0.15,
+      "uv": 0.10,
       "gunDogumu": "2026-12-28T08:23",
       "gunBatimi": "2026-12-28T17:39"
     },
@@ -82,7 +82,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 19,
       "ruzgarMax": 11.3,
-      "uv": 1.40,
+      "uv": 2.05,
       "gunDogumu": "2026-12-29T08:24",
       "gunBatimi": "2026-12-29T17:40"
     },
@@ -94,18 +94,12 @@
       "yagis": 0.00,
       "yagisOlasilik": 0,
       "ruzgarMax": 6.4,
-      "uv": 2.20,
+      "uv": 1.75,
       "gunDogumu": "2026-12-30T08:24",
       "gunBatimi": "2026-12-30T17:41"
     }
   ],
   "saatlik": [
-    {
-      "saat": "2026-12-24T20:00",
-      "sicaklik": 10.5,
-      "kod": 3,
-      "yagisOlasilik": 0
-    },
     {
       "saat": "2026-12-24T21:00",
       "sicaklik": 9.8,
@@ -243,6 +237,12 @@
       "sicaklik": 10.7,
       "kod": 3,
       "yagisOlasilik": 18
+    },
+    {
+      "saat": "2026-12-25T20:00",
+      "sicaklik": 10.4,
+      "kod": 3,
+      "yagisOlasilik": 28
     }
   ]
 }

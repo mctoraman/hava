@@ -1,16 +1,16 @@
 {
   "il": "26",
-  "guncelleme": "2026-12-24T17:30:57Z",
-  "guncellemeTR": "2026-12-24T20:30:57+03:00",
+  "guncelleme": "2026-12-24T18:01:16Z",
+  "guncellemeTR": "2026-12-24T21:01:16+03:00",
   "simdi": {
-    "sicaklik": 5.8,
+    "sicaklik": 5.7,
     "kod": 3,
-    "hissedilen": 2.8,
+    "hissedilen": 2.7,
     "nem": 76,
-    "ruzgar": 8.3,
+    "ruzgar": 7.9,
     "ruzgarHamle": 14.4,
-    "ruzgarYonu": 92,
-    "basinc": 923.0,
+    "ruzgarYonu": 93,
+    "basinc": 922.5,
     "yagis": 0.00
   },
   "gunler": [
@@ -46,7 +46,7 @@
       "yagis": 3.70,
       "yagisOlasilik": 48,
       "ruzgarMax": 10.5,
-      "uv": 1.85,
+      "uv": 1.35,
       "gunDogumu": "2026-12-26T08:17",
       "gunBatimi": "2026-12-26T17:39"
     },
@@ -58,7 +58,7 @@
       "yagis": 10.80,
       "yagisOlasilik": 94,
       "ruzgarMax": 19.8,
-      "uv": 1.15,
+      "uv": 0.70,
       "gunDogumu": "2026-12-27T08:17",
       "gunBatimi": "2026-12-27T17:39"
     },
@@ -70,7 +70,7 @@
       "yagis": 4.70,
       "yagisOlasilik": 84,
       "ruzgarMax": 15.0,
-      "uv": 0.30,
+      "uv": 0.25,
       "gunDogumu": "2026-12-28T08:18",
       "gunBatimi": "2026-12-28T17:40"
     },
@@ -82,7 +82,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 3,
       "ruzgarMax": 11.7,
-      "uv": 1.80,
+      "uv": 1.15,
       "gunDogumu": "2026-12-29T08:18",
       "gunBatimi": "2026-12-29T17:41"
     },
@@ -94,18 +94,12 @@
       "yagis": 0.00,
       "yagisOlasilik": 0,
       "ruzgarMax": 10.0,
-      "uv": 2.40,
+      "uv": 2.15,
       "gunDogumu": "2026-12-30T08:18",
       "gunBatimi": "2026-12-30T17:41"
     }
   ],
   "saatlik": [
-    {
-      "saat": "2026-12-24T20:00",
-      "sicaklik": 6.0,
-      "kod": 3,
-      "yagisOlasilik": 0
-    },
     {
       "saat": "2026-12-24T21:00",
       "sicaklik": 5.7,
@@ -243,6 +237,12 @@
       "sicaklik": 9.5,
       "kod": 3,
       "yagisOlasilik": 23
+    },
+    {
+      "saat": "2026-12-25T20:00",
+      "sicaklik": 7.6,
+      "kod": 80,
+      "yagisOlasilik": 8
     }
   ]
 }
