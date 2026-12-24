@@ -1,16 +1,16 @@
 {
   "il": "33",
-  "guncelleme": "2026-12-24T05:30:51Z",
-  "guncellemeTR": "2026-12-24T08:30:51+03:00",
+  "guncelleme": "2026-12-24T06:00:59Z",
+  "guncellemeTR": "2026-12-24T09:00:59+03:00",
   "simdi": {
-    "sicaklik": 11.1,
+    "sicaklik": 11.9,
     "kod": 2,
-    "hissedilen": 7.5,
+    "hissedilen": 8.5,
     "nem": 47,
     "ruzgar": 9.7,
     "ruzgarHamle": 15.8,
     "ruzgarYonu": 333,
-    "basinc": 1021.2,
+    "basinc": 1021.3,
     "yagis": 0.00
   },
   "gunler": [
@@ -46,7 +46,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 3,
       "ruzgarMax": 20.5,
-      "uv": 2.75,
+      "uv": 1.95,
       "gunDogumu": "2026-12-26T07:52",
       "gunBatimi": "2026-12-26T17:31"
     },
@@ -58,7 +58,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 48,
       "ruzgarMax": 16.8,
-      "uv": 2.95,
+      "uv": 2.80,
       "gunDogumu": "2026-12-27T07:52",
       "gunBatimi": "2026-12-27T17:32"
     },
@@ -70,7 +70,7 @@
       "yagis": 5.70,
       "yagisOlasilik": 71,
       "ruzgarMax": 13.9,
-      "uv": 1.50,
+      "uv": 2.40,
       "gunDogumu": "2026-12-28T07:53",
       "gunBatimi": "2026-12-28T17:32"
     },
@@ -82,7 +82,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 5,
       "ruzgarMax": 9.1,
-      "uv": 2.75,
+      "uv": 2.80,
       "gunDogumu": "2026-12-29T07:53",
       "gunBatimi": "2026-12-29T17:33"
     },
@@ -94,18 +94,12 @@
       "yagis": 0.00,
       "yagisOlasilik": 4,
       "ruzgarMax": 10.1,
-      "uv": 2.55,
+      "uv": 2.85,
       "gunDogumu": "2026-12-30T07:53",
       "gunBatimi": "2026-12-30T17:34"
     }
   ],
   "saatlik": [
-    {
-      "saat": "2026-12-24T08:00",
-      "sicaklik": 10.9,
-      "kod": 3,
-      "yagisOlasilik": 0
-    },
     {
       "saat": "2026-12-24T09:00",
       "sicaklik": 11.9,
@@ -241,6 +235,12 @@
     {
       "saat": "2026-12-25T07:00",
       "sicaklik": 13.7,
+      "kod": 3,
+      "yagisOlasilik": 0
+    },
+    {
+      "saat": "2026-12-25T08:00",
+      "sicaklik": 13.8,
       "kod": 3,
       "yagisOlasilik": 0
     }
