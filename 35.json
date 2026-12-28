@@ -1,16 +1,16 @@
 {
   "il": "35",
-  "guncelleme": "2026-12-28T05:30:54Z",
-  "guncellemeTR": "2026-12-28T08:30:54+03:00",
+  "guncelleme": "2026-12-28T06:01:05Z",
+  "guncellemeTR": "2026-12-28T09:01:05+03:00",
   "simdi": {
-    "sicaklik": 8.2,
+    "sicaklik": 8.1,
     "kod": 2,
-    "hissedilen": 7.0,
-    "nem": 81,
+    "hissedilen": 6.9,
+    "nem": 82,
     "ruzgar": 0.4,
     "ruzgarHamle": 1.1,
     "ruzgarYonu": 360,
-    "basinc": 1011.8,
+    "basinc": 1012.0,
     "yagis": 0.00
   },
   "gunler": [
@@ -22,7 +22,7 @@
       "yagis": 0.40,
       "yagisOlasilik": 60,
       "ruzgarMax": 7.7,
-      "uv": 1.35,
+      "uv": 1.30,
       "gunDogumu": "2026-12-28T08:27",
       "gunBatimi": "2026-12-28T17:57"
     },
@@ -58,7 +58,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 0,
       "ruzgarMax": 5.9,
-      "uv": 2.55,
+      "uv": 2.50,
       "gunDogumu": "2026-12-31T08:28",
       "gunBatimi": "2026-12-31T18:00"
     },
@@ -70,7 +70,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 0,
       "ruzgarMax": 12.6,
-      "uv": 2.35,
+      "uv": 2.50,
       "gunDogumu": "2027-01-01T08:28",
       "gunBatimi": "2027-01-01T18:00"
     },
@@ -82,7 +82,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 14,
       "ruzgarMax": 14.8,
-      "uv": 1.75,
+      "uv": 1.90,
       "gunDogumu": "2027-01-02T08:28",
       "gunBatimi": "2027-01-02T18:01"
     },
@@ -94,18 +94,12 @@
       "yagis": 0.00,
       "yagisOlasilik": 18,
       "ruzgarMax": 16.8,
-      "uv": 1.35,
+      "uv": 1.05,
       "gunDogumu": "2027-01-03T08:28",
       "gunBatimi": "2027-01-03T18:02"
     }
   ],
   "saatlik": [
-    {
-      "saat": "2026-12-28T08:00",
-      "sicaklik": 8.4,
-      "kod": 3,
-      "yagisOlasilik": 0
-    },
     {
       "saat": "2026-12-28T09:00",
       "sicaklik": 8.1,
@@ -241,6 +235,12 @@
     {
       "saat": "2026-12-29T07:00",
       "sicaklik": 3.8,
+      "kod": 2,
+      "yagisOlasilik": 0
+    },
+    {
+      "saat": "2026-12-29T08:00",
+      "sicaklik": 3.9,
       "kod": 2,
       "yagisOlasilik": 0
     }

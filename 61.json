@@ -1,16 +1,16 @@
 {
   "il": "61",
-  "guncelleme": "2026-12-28T05:30:54Z",
-  "guncellemeTR": "2026-12-28T08:30:54+03:00",
+  "guncelleme": "2026-12-28T06:01:06Z",
+  "guncellemeTR": "2026-12-28T09:01:06+03:00",
   "simdi": {
-    "sicaklik": 13.3,
+    "sicaklik": 13.4,
     "kod": 3,
-    "hissedilen": 10.6,
+    "hissedilen": 10.7,
     "nem": 54,
-    "ruzgar": 9.0,
+    "ruzgar": 9.1,
     "ruzgarHamle": 15.8,
-    "ruzgarYonu": 196,
-    "basinc": 1004.8,
+    "ruzgarYonu": 198,
+    "basinc": 1004.6,
     "yagis": 0.00
   },
   "gunler": [
@@ -22,7 +22,7 @@
       "yagis": 0.10,
       "yagisOlasilik": 13,
       "ruzgarMax": 13.8,
-      "uv": 1.10,
+      "uv": 1.00,
       "gunDogumu": "2026-12-28T07:45",
       "gunBatimi": "2026-12-28T16:59"
     },
@@ -34,7 +34,7 @@
       "yagis": 5.40,
       "yagisOlasilik": 98,
       "ruzgarMax": 20.1,
-      "uv": 2.15,
+      "uv": 1.75,
       "gunDogumu": "2026-12-29T07:45",
       "gunBatimi": "2026-12-29T17:00"
     },
@@ -46,7 +46,7 @@
       "yagis": 10.60,
       "yagisOlasilik": 100,
       "ruzgarMax": 18.3,
-      "uv": 1.25,
+      "uv": 0.35,
       "gunDogumu": "2026-12-30T07:45",
       "gunBatimi": "2026-12-30T17:01"
     },
@@ -82,7 +82,7 @@
       "yagis": 0.00,
       "yagisOlasilik": 0,
       "ruzgarMax": 9.0,
-      "uv": 2.10,
+      "uv": 2.30,
       "gunDogumu": "2027-01-02T07:45",
       "gunBatimi": "2027-01-02T17:03"
     },
@@ -94,18 +94,12 @@
       "yagis": 0.00,
       "yagisOlasilik": 0,
       "ruzgarMax": 9.5,
-      "uv": 2.10,
+      "uv": 2.25,
       "gunDogumu": "2027-01-03T07:45",
       "gunBatimi": "2027-01-03T17:04"
     }
   ],
   "saatlik": [
-    {
-      "saat": "2026-12-28T08:00",
-      "sicaklik": 13.4,
-      "kod": 3,
-      "yagisOlasilik": 5
-    },
     {
       "saat": "2026-12-28T09:00",
       "sicaklik": 13.4,
@@ -243,6 +237,12 @@
       "sicaklik": 10.1,
       "kod": 3,
       "yagisOlasilik": 48
+    },
+    {
+      "saat": "2026-12-29T08:00",
+      "sicaklik": 10.3,
+      "kod": 3,
+      "yagisOlasilik": 43
     }
   ]
 }
